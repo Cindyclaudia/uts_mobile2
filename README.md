@@ -1,3 +1,7 @@
+Nama: Cindy Claudia Septiani
+NPM:23552011412
+Kelas: 23 CNS A
+
 BAGIAN A – TEORI (Penjelasan Lengkap)
 1. Perbedaan antara Cubit dan Bloc dalam arsitektur Flutter
 Cubit
